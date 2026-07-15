@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3eh054/v1
 canonical_location: https://kanripo.org/bkk/KR3eh054/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 腳氣概論
   identifiers:
@@ -16,9 +16,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3eh054_000.yaml, hash: 'sha256:dbeeee2244340c143ee510d1fba5574d00b6b82e48098e58d2497fda6309b5bc'}
+  - {seq: 0, filename: KR3eh054_000.yaml, hash: 'sha256:fa37999180f15a3bc6b1e72eab458b81129bc7bf3deeb4bfbeb287b7ba2cfa29'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3eh054_000.markers.yaml, hash: 'sha256:cefb5b8d99ee6e570a3769a40de47ad88e702107ba0fb4d5cb66fdd093e20e5f'}
+  - {seq: 0, role: markers, filename: assets/KR3eh054_000.markers.yaml, hash: 'sha256:de15ef462c437ce7935e5904fc0540f72d6b898fd9bb5604038aef8456f84db8'}
 table_of_contents:
 - ref:
     seq: 0
@@ -440,4 +440,7 @@ table_of_contents:
   label: 博濟堂記
   type: section
   level: 1
-hash: sha256:c4302ca0786f15c12dd23f9e259afc2ee2c18eb5014d2992bbcdff1ff8b1dd93
+hash: sha256:660c390aea6723cbf2666ee0bd1cd583bb8010c9666352f397ca976cb45b88f1
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
