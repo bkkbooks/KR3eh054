@@ -18,7 +18,7 @@ assets:
   parts:
   - {seq: 0, filename: KR3eh054_000.yaml, hash: 'sha256:fa37999180f15a3bc6b1e72eab458b81129bc7bf3deeb4bfbeb287b7ba2cfa29'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3eh054_000.markers.yaml, hash: 'sha256:de15ef462c437ce7935e5904fc0540f72d6b898fd9bb5604038aef8456f84db8'}
+  - {seq: 0, role: markers, filename: assets/KR3eh054_000.markers.yaml, hash: 'sha256:9b0c8eeaedb04c78a588e21dd7a88c5b40e97093496524fa0c8e8f2c04ec823f'}
 table_of_contents:
 - ref:
     seq: 0
@@ -440,7 +440,7 @@ table_of_contents:
   label: 博濟堂記
   type: section
   level: 1
-hash: sha256:660c390aea6723cbf2666ee0bd1cd583bb8010c9666352f397ca976cb45b88f1
+hash: sha256:280c916da5f4cecf6dc2d57bbdd2c26083748d86a5482bc7ebae3c6ca0036639
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
